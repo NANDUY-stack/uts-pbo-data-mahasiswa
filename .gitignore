@@ -1,0 +1,32 @@
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Hasil build
+build/
+dist/
+*.spec
+
+# Database lokal
+*.sqlite3
+*.sqlite3-journal
+*.db
+
+# File rahasia
+.env
+.env.*
+*.pem
+*.key
+
+# Log, arsip, dan file sistem/editor
+*.log
+*.zip
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
